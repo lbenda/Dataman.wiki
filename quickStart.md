@@ -8,4 +8,4 @@ Extended configuration is used for more specific configuration of DB tool. As au
 
 The extended configuration can be stored in file or in database.
 
-![Struktura XSD][ExConf.svg]
+![Structure of XSD](./ExConf.svg)
