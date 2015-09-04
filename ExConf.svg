@@ -1,5 +1,4 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<?xml-stylesheet href='ExConf.css' type='text/css'?>
 <!DOCTYPE svg PUBLIC '-//W3C//DTD SVG 1.1//EN' 'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'>
 <svg id='svg' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' onload='loadSVG();'>
 <title>XsdVi</title>
@@ -249,6 +248,32 @@
 ]]></script>
 
 <defs>
+<style type='text/css'><![CDATA[
+svg {pointer-events: none;}
+text {font-family: arial; font-size: 11px;}
+line, polyline, polygon {fill: none; stroke: black;}
+
+.strong {font-size: 12px; font-weight: bold;}
+.small {font-size: 10px;}
+.big {font-size: 15px; fill: #882222;}
+
+.button {fill: white; stroke: black; pointer-events: all;}
+.shadow {fill: #ccccd8; stroke: none;}
+.connection {fill: none; stroke: #666666;}
+.empty {fill: none; stroke: black;}
+.filled {fill: black; stroke: none;}
+
+.boxelement, .boxany, .boxattribute1, .boxanyattribute {fill: #FFFFBB; stroke: #776633; pointer-events: all;}
+.boxattribute2 {fill: #FFFFBB; stroke: #776633; pointer-events: all; stroke-dasharray: 2;}
+.boxschema, .boxloop, .boxcompositor {fill: #E7EBF3; stroke: #666677;}
+.boxselector, .boxfield, .boxidc {fill: #E0F7B7; stroke: #667733;}
+
+.lax {fill: white; stroke: black;}
+.skip {fill: #cc6666; stroke: black;}
+.strict {fill: black; stroke: none;}
+
+.border {fill: #f9f9f9; stroke: #dddddd;}
+]]></style>
   <symbol class='button' id='plus'>
     <rect x='1' y='1' width='10' height='10'/>
     <line x1='3' y1='6' x2='9' y2='6'/>
@@ -275,19 +300,19 @@
 </g>
 
 <g id='_1_1' class='box' transform='translate(128,50)'>
-<rect class='shadow' x='3' y='3' width='279' height='46'/>
-<rect class='boxelement' x='0' y='0' width='279' height='46'
+<rect class='shadow' x='3' y='3' width='255' height='46'/>
+<rect class='boxelement' x='0' y='0' width='255' height='46'
 onmouseover='makeVisible("_1_1")' onmouseout='makeHidden("_1_1")'/>
-<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf.xsd</text>
+<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf</text>
 <text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
 <text class='strong' x='5' y='27'>exConf</text>
 <text class='visible' x='5' y='41'>type: exConfType</text>
 <line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
-<use x='278' y='17' xlink:href='#minus' id='s_1_1' onclick='show("_1_1")'/>
+<use x='254' y='17' xlink:href='#minus' id='s_1_1' onclick='show("_1_1")'/>
 </g>
 
-<g id='_1_1_1' class='box' transform='translate(452,50)'>
+<g id='_1_1_1' class='box' transform='translate(428,50)'>
 <rect class='boxcompositor' x='0' y='8' width='60' height='31' rx='9'/>
 <circle cx='42' cy='14' r='2'/>
 <circle cx='42' cy='23' r='2'/>
@@ -300,21 +325,21 @@ onmouseover='makeVisible("_1_1")' onmouseout='makeHidden("_1_1")'/>
 <use x='59' y='17' xlink:href='#minus' id='s_1_1_1' onclick='show("_1_1_1")'/>
 </g>
 
-<g id='_1_1_1_1' class='box' transform='translate(557,50)'>
-<rect class='shadow' x='3' y='3' width='279' height='46'/>
-<rect class='boxelement' x='0' y='0' width='279' height='46'
+<g id='_1_1_1_1' class='box' transform='translate(533,50)'>
+<rect class='shadow' x='3' y='3' width='255' height='46'/>
+<rect class='boxelement' x='0' y='0' width='255' height='46'
 onmouseover='makeVisible("_1_1_1_1")' onmouseout='makeHidden("_1_1_1_1")'/>
-<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf.xsd</text>
+<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf</text>
 <text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
 <text class='strong' x='5' y='27'>schemas</text>
 <text class='visible' x='5' y='41'>type: schemasType</text>
 <text x='5' y='59'>0..1</text>
 <line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
-<use x='278' y='17' xlink:href='#minus' id='s_1_1_1_1' onclick='show("_1_1_1_1")'/>
+<use x='254' y='17' xlink:href='#minus' id='s_1_1_1_1' onclick='show("_1_1_1_1")'/>
 </g>
 
-<g id='_1_1_1_1_1' class='box' transform='translate(881,50)'>
+<g id='_1_1_1_1_1' class='box' transform='translate(833,50)'>
 <rect class='boxcompositor' x='0' y='8' width='60' height='31' rx='9'/>
 <circle cx='42' cy='14' r='2'/>
 <circle cx='42' cy='23' r='2'/>
@@ -327,56 +352,187 @@ onmouseover='makeVisible("_1_1_1_1")' onmouseout='makeHidden("_1_1_1_1")'/>
 <use x='59' y='17' xlink:href='#minus' id='s_1_1_1_1_1' onclick='show("_1_1_1_1_1")'/>
 </g>
 
-<g id='_1_1_1_1_1_1' class='box' transform='translate(986,50)'>
-<rect class='shadow' x='3' y='3' width='279' height='46'/>
-<rect class='boxelement' x='0' y='0' width='279' height='46'
+<g id='_1_1_1_1_1_1' class='box' transform='translate(938,50)'>
+<rect class='shadow' x='3' y='3' width='255' height='46'/>
+<rect class='boxelement' x='0' y='0' width='255' height='46'
 onmouseover='makeVisible("_1_1_1_1_1_1")' onmouseout='makeHidden("_1_1_1_1_1_1")'/>
-<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf.xsd</text>
+<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf</text>
 <text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
 <text class='strong' x='5' y='27'>schema</text>
 <text class='visible' x='5' y='41'>type: schemaType</text>
 <text x='5' y='59'>1..∞</text>
 <line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
-<use x='278' y='17' xlink:href='#minus' id='s_1_1_1_1_1_1' onclick='show("_1_1_1_1_1_1")'/>
+<use x='254' y='17' xlink:href='#minus' id='s_1_1_1_1_1_1' onclick='show("_1_1_1_1_1_1")'/>
 </g>
 
-<g id='_1_1_1_1_1_1_1' class='box' transform='translate(1310,50)'>
+<g id='_1_1_1_1_1_1_1' class='box' transform='translate(1238,50)'>
+<rect class='boxcompositor' x='0' y='8' width='60' height='31' rx='9'/>
+<circle cx='42' cy='14' r='2'/>
+<circle cx='42' cy='23' r='2'/>
+<circle cx='42' cy='32' r='2'/>
+<text class='small' x='30' y='17'>1</text>
+<text class='small' x='30' y='26'>2</text>
+<text class='small' x='30' y='35'>3</text>
+<line x1='42' y1='14' x2='42' y2='32'/>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='59' y='17' xlink:href='#minus' id='s_1_1_1_1_1_1_1' onclick='show("_1_1_1_1_1_1_1")'/>
+</g>
+
+<g id='_1_1_1_1_1_1_1_1' class='box' transform='translate(1343,50)'>
+<rect class='shadow' x='3' y='3' width='255' height='46'/>
+<rect class='boxelement' x='0' y='0' width='255' height='46'
+onmouseover='makeVisible("_1_1_1_1_1_1_1_1")' onmouseout='makeHidden("_1_1_1_1_1_1_1_1")'/>
+<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf</text>
+<text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
+<text class='strong' x='5' y='27'>audit</text>
+<text class='visible' x='5' y='41'>type: auditType</text>
+<text x='5' y='59'>0..1</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='254' y='17' xlink:href='#minus' id='s_1_1_1_1_1_1_1_1' onclick='show("_1_1_1_1_1_1_1_1")'/>
+</g>
+
+<g id='_1_1_1_1_1_1_1_1_1' class='box' transform='translate(1643,50)'>
+<rect class='boxcompositor' x='0' y='8' width='60' height='31' rx='9'/>
+<circle cx='42' cy='14' r='2'/>
+<circle cx='42' cy='23' r='2'/>
+<circle cx='42' cy='32' r='2'/>
+<text class='small' x='30' y='17'>1</text>
+<text class='small' x='30' y='26'>2</text>
+<text class='small' x='30' y='35'>3</text>
+<line x1='42' y1='14' x2='42' y2='32'/>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='59' y='17' xlink:href='#minus' id='s_1_1_1_1_1_1_1_1_1' onclick='show("_1_1_1_1_1_1_1_1_1")'/>
+</g>
+
+<g id='_1_1_1_1_1_1_1_1_1_1' class='box' transform='translate(1748,50)'>
+<rect class='shadow' x='3' y='3' width='255' height='46'/>
+<rect class='boxelement' x='0' y='0' width='255' height='46'
+onmouseover='makeVisible("_1_1_1_1_1_1_1_1_1_1")' onmouseout='makeHidden("_1_1_1_1_1_1_1_1_1_1")'/>
+<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf</text>
+<text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
+<text class='strong' x='5' y='27'>targetLogTable</text>
+<text class='visible' x='5' y='41'>type: dbTableType</text>
+<text x='5' y='59'>0..1</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='254' y='17' xlink:href='#minus' id='s_1_1_1_1_1_1_1_1_1_1' onclick='show("_1_1_1_1_1_1_1_1_1_1")'/>
+</g>
+
+<g id='_1_1_1_1_1_1_1_1_1_1_1' class='box' transform='translate(2048,50)'>
+<rect class='boxcompositor' x='0' y='8' width='60' height='31' rx='9'/>
+<circle cx='42' cy='14' r='2'/>
+<circle cx='42' cy='23' r='2'/>
+<circle cx='42' cy='32' r='2'/>
+<text class='small' x='30' y='17'>1</text>
+<text class='small' x='30' y='26'>2</text>
+<text class='small' x='30' y='35'>3</text>
+<line x1='42' y1='14' x2='42' y2='32'/>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='59' y='17' xlink:href='#minus' id='s_1_1_1_1_1_1_1_1_1_1_1' onclick='show("_1_1_1_1_1_1_1_1_1_1_1")'/>
+</g>
+
+<g id='_1_1_1_1_1_1_1_1_1_1_1_1' class='box' transform='translate(2153,50)'>
+<rect class='shadow' x='3' y='3' width='255' height='46'/>
+<rect class='boxelement' x='0' y='0' width='255' height='46'
+onmouseover='makeVisible("_1_1_1_1_1_1_1_1_1_1_1_1")' onmouseout='makeHidden("_1_1_1_1_1_1_1_1_1_1_1_1")'/>
+<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf</text>
+<text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
+<text class='strong' x='5' y='27'>audit</text>
+<text class='visible' x='5' y='41'>type: auditType</text>
+<text x='5' y='59'>0..1</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='254' y='17' xlink:href='#minus' id='s_1_1_1_1_1_1_1_1_1_1_1_1' onclick='show("_1_1_1_1_1_1_1_1_1_1_1_1")'/>
+</g>
+
+<g id='_1_1_1_1_1_1_1_1_1_1_1_1_1' class='box' transform='translate(2453,50)'>
+<rect class='boxloop' x='0' y='12' width='60' height='21' rx='9'/>
+<polygon class='filled' points='33,8 28,12 33,17'/>
+<polygon class='filled' points='55,24 60,19 65,24'/>
+<text x='10' y='27'>LOOP</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+</g>
+
+<g id='_1_1_1_1_1_1_1_1_1_1_2' class='box' transform='translate(2048,121)'>
 <rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
 <rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
-onmouseover='makeVisible("_1_1_1_1_1_1_1")' onmouseout='makeHidden("_1_1_1_1_1_1_1")'/>
+onmouseover='makeVisible("_1_1_1_1_1_1_1_1_1_1_2")' onmouseout='makeHidden("_1_1_1_1_1_1_1_1_1_1_2")'/>
+<text class='strong' x='5' y='27'><tspan class='big'>@</tspan> table</text>
+<text class='visible' x='5' y='41'>type: string</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+</g>
+
+<g id='_1_1_1_1_1_1_1_1_1_1_3' class='box' transform='translate(2048,192)'>
+<rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
+<rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
+onmouseover='makeVisible("_1_1_1_1_1_1_1_1_1_1_3")' onmouseout='makeHidden("_1_1_1_1_1_1_1_1_1_1_3")'/>
 <text class='strong' x='5' y='27'><tspan class='big'>@</tspan> catalog</text>
 <text class='visible' x='5' y='41'>type: string</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
 <line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
 </g>
 
-<g id='_1_1_1_1_1_1_2' class='box' transform='translate(1310,121)'>
+<g id='_1_1_1_1_1_1_1_1_1_1_4' class='box' transform='translate(2048,263)'>
 <rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
 <rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
-onmouseover='makeVisible("_1_1_1_1_1_1_2")' onmouseout='makeHidden("_1_1_1_1_1_1_2")'/>
+onmouseover='makeVisible("_1_1_1_1_1_1_1_1_1_1_4")' onmouseout='makeHidden("_1_1_1_1_1_1_1_1_1_1_4")'/>
 <text class='strong' x='5' y='27'><tspan class='big'>@</tspan> schema</text>
 <text class='visible' x='5' y='41'>type: string</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
-<line class='connection' id='p_1_1_1_1_1_1_2' x1='-35' y1='-48' x2='-35' y2='-40'/>
+<line class='connection' id='p_1_1_1_1_1_1_1_1_1_1_4' x1='-35' y1='-190' x2='-35' y2='-40'/>
 <path class='connection' d='M-35,-40 Q-35,15 0,23'/>
 </g>
 
-<g id='_1_1_1_2' class='box' transform='translate(557,192)'>
-<rect class='shadow' x='3' y='3' width='279' height='46'/>
-<rect class='boxelement' x='0' y='0' width='279' height='46'
+<g id='_1_1_1_1_1_1_1_1_2' class='box' transform='translate(1643,334)'>
+<rect class='shadow' x='3' y='3' width='129' height='46' rx='9'/>
+<rect class='boxattribute1' x='0' y='0' width='129' height='46' rx='9'
+onmouseover='makeVisible("_1_1_1_1_1_1_1_1_2")' onmouseout='makeHidden("_1_1_1_1_1_1_1_1_2")'/>
+<text class='strong' x='5' y='27'><tspan class='big'>@</tspan> type</text>
+<text class='visible' x='5' y='41'>type: auditTypeType</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
+<line class='connection' id='p_1_1_1_1_1_1_1_1_2' x1='-35' y1='-261' x2='-35' y2='-40'/>
+<path class='connection' d='M-35,-40 Q-35,15 0,23'/>
+</g>
+
+<g id='_1_1_1_1_1_1_2' class='box' transform='translate(1238,405)'>
+<rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
+<rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
+onmouseover='makeVisible("_1_1_1_1_1_1_2")' onmouseout='makeHidden("_1_1_1_1_1_1_2")'/>
+<text class='strong' x='5' y='27'><tspan class='big'>@</tspan> catalog</text>
+<text class='visible' x='5' y='41'>type: string</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+</g>
+
+<g id='_1_1_1_1_1_1_3' class='box' transform='translate(1238,476)'>
+<rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
+<rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
+onmouseover='makeVisible("_1_1_1_1_1_1_3")' onmouseout='makeHidden("_1_1_1_1_1_1_3")'/>
+<text class='strong' x='5' y='27'><tspan class='big'>@</tspan> schema</text>
+<text class='visible' x='5' y='41'>type: string</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
+<line class='connection' id='p_1_1_1_1_1_1_3' x1='-35' y1='-403' x2='-35' y2='-40'/>
+<path class='connection' d='M-35,-40 Q-35,15 0,23'/>
+</g>
+
+<g id='_1_1_1_2' class='box' transform='translate(533,547)'>
+<rect class='shadow' x='3' y='3' width='255' height='46'/>
+<rect class='boxelement' x='0' y='0' width='255' height='46'
 onmouseover='makeVisible("_1_1_1_2")' onmouseout='makeHidden("_1_1_1_2")'/>
-<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf.xsd</text>
+<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf</text>
 <text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
 <text class='strong' x='5' y='27'>tableOfKeySQLs</text>
 <text class='visible' x='5' y='41'>type: tableOfKeySQLsType</text>
 <text x='5' y='59'>0..1</text>
 <line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
-<use x='278' y='17' xlink:href='#minus' id='s_1_1_1_2' onclick='show("_1_1_1_2")'/>
+<use x='254' y='17' xlink:href='#minus' id='s_1_1_1_2' onclick='show("_1_1_1_2")'/>
 </g>
 
-<g id='_1_1_1_2_1' class='box' transform='translate(881,192)'>
+<g id='_1_1_1_2_1' class='box' transform='translate(833,547)'>
 <rect class='boxcompositor' x='0' y='8' width='60' height='31' rx='9'/>
 <circle cx='42' cy='14' r='2'/>
 <circle cx='42' cy='23' r='2'/>
@@ -389,21 +545,21 @@ onmouseover='makeVisible("_1_1_1_2")' onmouseout='makeHidden("_1_1_1_2")'/>
 <use x='59' y='17' xlink:href='#minus' id='s_1_1_1_2_1' onclick='show("_1_1_1_2_1")'/>
 </g>
 
-<g id='_1_1_1_2_1_1' class='box' transform='translate(986,192)'>
-<rect class='shadow' x='3' y='3' width='279' height='46'/>
-<rect class='boxelement' x='0' y='0' width='279' height='46'
+<g id='_1_1_1_2_1_1' class='box' transform='translate(938,547)'>
+<rect class='shadow' x='3' y='3' width='255' height='46'/>
+<rect class='boxelement' x='0' y='0' width='255' height='46'
 onmouseover='makeVisible("_1_1_1_2_1_1")' onmouseout='makeHidden("_1_1_1_2_1_1")'/>
-<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf.xsd</text>
+<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf</text>
 <text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
 <text class='strong' x='5' y='27'>tableOfKeySQL</text>
 <text class='visible' x='5' y='41'>type: tableOfKeySQLType</text>
 <text x='5' y='59'>1..∞</text>
 <line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
-<use x='278' y='17' xlink:href='#minus' id='s_1_1_1_2_1_1' onclick='show("_1_1_1_2_1_1")'/>
+<use x='254' y='17' xlink:href='#minus' id='s_1_1_1_2_1_1' onclick='show("_1_1_1_2_1_1")'/>
 </g>
 
-<g id='_1_1_1_2_1_1_1' class='box' transform='translate(1310,192)'>
+<g id='_1_1_1_2_1_1_1' class='box' transform='translate(1238,547)'>
 <rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
 <rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
 onmouseover='makeVisible("_1_1_1_2_1_1_1")' onmouseout='makeHidden("_1_1_1_2_1_1_1")'/>
@@ -413,22 +569,22 @@ onmouseover='makeVisible("_1_1_1_2_1_1_1")' onmouseout='makeHidden("_1_1_1_2_1_1
 <line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
 </g>
 
-<g id='_1_1_1_3' class='box' transform='translate(557,263)'>
-<rect class='shadow' x='3' y='3' width='279' height='46'/>
-<rect class='boxelement' x='0' y='0' width='279' height='46'
+<g id='_1_1_1_3' class='box' transform='translate(533,618)'>
+<rect class='shadow' x='3' y='3' width='255' height='46'/>
+<rect class='boxelement' x='0' y='0' width='255' height='46'
 onmouseover='makeVisible("_1_1_1_3")' onmouseout='makeHidden("_1_1_1_3")'/>
-<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf.xsd</text>
+<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf</text>
 <text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
-<text class='strong' x='5' y='27'>tableDescriptionExtensions</text>
-<text class='visible' x='5' y='41'>type: tableDescriptionExtensionsType</text>
+<text class='strong' x='5' y='27'>tables</text>
+<text class='visible' x='5' y='41'>type: tablesType</text>
 <text x='5' y='59'>0..1</text>
-<line class='connection' id='p_1_1_1_3' x1='-35' y1='-190' x2='-35' y2='-40'/>
+<line class='connection' id='p_1_1_1_3' x1='-35' y1='-545' x2='-35' y2='-40'/>
 <path class='connection' d='M-35,-40 Q-35,15 0,23'/>
-<use x='278' y='17' xlink:href='#minus' id='s_1_1_1_3' onclick='show("_1_1_1_3")'/>
+<use x='254' y='17' xlink:href='#minus' id='s_1_1_1_3' onclick='show("_1_1_1_3")'/>
 </g>
 
-<g id='_1_1_1_3_1' class='box' transform='translate(881,263)'>
+<g id='_1_1_1_3_1' class='box' transform='translate(833,618)'>
 <rect class='boxcompositor' x='0' y='8' width='60' height='31' rx='9'/>
 <circle cx='42' cy='14' r='2'/>
 <circle cx='42' cy='23' r='2'/>
@@ -441,21 +597,21 @@ onmouseover='makeVisible("_1_1_1_3")' onmouseout='makeHidden("_1_1_1_3")'/>
 <use x='59' y='17' xlink:href='#minus' id='s_1_1_1_3_1' onclick='show("_1_1_1_3_1")'/>
 </g>
 
-<g id='_1_1_1_3_1_1' class='box' transform='translate(986,263)'>
-<rect class='shadow' x='3' y='3' width='279' height='46'/>
-<rect class='boxelement' x='0' y='0' width='279' height='46'
+<g id='_1_1_1_3_1_1' class='box' transform='translate(938,618)'>
+<rect class='shadow' x='3' y='3' width='255' height='46'/>
+<rect class='boxelement' x='0' y='0' width='255' height='46'
 onmouseover='makeVisible("_1_1_1_3_1_1")' onmouseout='makeHidden("_1_1_1_3_1_1")'/>
-<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf.xsd</text>
+<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf</text>
 <text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
-<text class='strong' x='5' y='27'>tableDescriptionExtension</text>
-<text class='visible' x='5' y='41'>type: tableDescriptionExtensionType</text>
+<text class='strong' x='5' y='27'>table</text>
+<text class='visible' x='5' y='41'>type: tableType</text>
 <text x='5' y='59'>1..∞</text>
 <line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
-<use x='278' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1' onclick='show("_1_1_1_3_1_1")'/>
+<use x='254' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1' onclick='show("_1_1_1_3_1_1")'/>
 </g>
 
-<g id='_1_1_1_3_1_1_1' class='box' transform='translate(1310,263)'>
+<g id='_1_1_1_3_1_1_1' class='box' transform='translate(1238,618)'>
 <rect class='boxcompositor' x='0' y='8' width='60' height='31' rx='9'/>
 <circle cx='42' cy='14' r='2'/>
 <circle cx='42' cy='23' r='2'/>
@@ -468,21 +624,7 @@ onmouseover='makeVisible("_1_1_1_3_1_1")' onmouseout='makeHidden("_1_1_1_3_1_1")
 <use x='59' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1' onclick='show("_1_1_1_3_1_1_1")'/>
 </g>
 
-<g id='_1_1_1_3_1_1_1_1' class='box' transform='translate(1415,263)'>
-<rect class='shadow' x='3' y='3' width='279' height='46'/>
-<rect class='boxelement' x='0' y='0' width='279' height='46'
-onmouseover='makeVisible("_1_1_1_3_1_1_1_1")' onmouseout='makeHidden("_1_1_1_3_1_1_1_1")'/>
-<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf.xsd</text>
-<text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
-<text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
-<text class='strong' x='5' y='27'>comboBox</text>
-<text class='visible' x='5' y='41'>type: comboBoxType</text>
-<text x='5' y='59'>0..∞</text>
-<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
-<use x='278' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_1' onclick='show("_1_1_1_3_1_1_1_1")'/>
-</g>
-
-<g id='_1_1_1_3_1_1_1_1_1' class='box' transform='translate(1739,263)'>
+<g id='_1_1_1_3_1_1_1_1' class='box' transform='translate(1343,618)'>
 <rect class='boxcompositor' x='0' y='8' width='60' height='31' rx='9'/>
 <circle cx='42' cy='14' r='2'/>
 <circle cx='42' cy='23' r='2'/>
@@ -492,106 +634,396 @@ onmouseover='makeVisible("_1_1_1_3_1_1_1_1")' onmouseout='makeHidden("_1_1_1_3_1
 <text class='small' x='30' y='35'>3</text>
 <line x1='42' y1='14' x2='42' y2='32'/>
 <line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
-<use x='59' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_1_1' onclick='show("_1_1_1_3_1_1_1_1_1")'/>
+<use x='59' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_1' onclick='show("_1_1_1_3_1_1_1_1")'/>
 </g>
 
-<g id='_1_1_1_3_1_1_1_1_1_1' class='box' transform='translate(1844,263)'>
-<rect class='shadow' x='3' y='3' width='279' height='46'/>
-<rect class='boxelement' x='0' y='0' width='279' height='46'
-onmouseover='makeVisible("_1_1_1_3_1_1_1_1_1_1")' onmouseout='makeHidden("_1_1_1_3_1_1_1_1_1_1")'/>
-<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf.xsd</text>
+<g id='_1_1_1_3_1_1_1_1_1' class='box' transform='translate(1448,618)'>
+<rect class='shadow' x='3' y='3' width='255' height='46'/>
+<rect class='boxelement' x='0' y='0' width='255' height='46'
+onmouseover='makeVisible("_1_1_1_3_1_1_1_1_1")' onmouseout='makeHidden("_1_1_1_3_1_1_1_1_1")'/>
+<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf</text>
 <text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
-<text class='strong' x='5' y='27'>reloadOn</text>
-<text class='visible' x='5' y='41'>type: dbTableType</text>
-<text x='5' y='59'>0..∞</text>
+<text class='strong' x='5' y='27'>audit</text>
+<text class='visible' x='5' y='41'>type: auditType</text>
+<text x='5' y='59'>0..1</text>
 <line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
-<use x='278' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_1_1_1' onclick='show("_1_1_1_3_1_1_1_1_1_1")'/>
+<use x='254' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_1_1' onclick='show("_1_1_1_3_1_1_1_1_1")'/>
 </g>
 
-<g id='_1_1_1_3_1_1_1_1_1_1_1' class='box' transform='translate(2168,263)'>
+<g id='_1_1_1_3_1_1_1_1_1_1' class='box' transform='translate(1748,618)'>
+<rect class='boxcompositor' x='0' y='8' width='60' height='31' rx='9'/>
+<circle cx='42' cy='14' r='2'/>
+<circle cx='42' cy='23' r='2'/>
+<circle cx='42' cy='32' r='2'/>
+<text class='small' x='30' y='17'>1</text>
+<text class='small' x='30' y='26'>2</text>
+<text class='small' x='30' y='35'>3</text>
+<line x1='42' y1='14' x2='42' y2='32'/>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='59' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_1_1_1' onclick='show("_1_1_1_3_1_1_1_1_1_1")'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_1_1_1_1' class='box' transform='translate(1853,618)'>
+<rect class='shadow' x='3' y='3' width='255' height='46'/>
+<rect class='boxelement' x='0' y='0' width='255' height='46'
+onmouseover='makeVisible("_1_1_1_3_1_1_1_1_1_1_1")' onmouseout='makeHidden("_1_1_1_3_1_1_1_1_1_1_1")'/>
+<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf</text>
+<text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
+<text class='strong' x='5' y='27'>targetLogTable</text>
+<text class='visible' x='5' y='41'>type: dbTableType</text>
+<text x='5' y='59'>0..1</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='254' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_1_1_1_1' onclick='show("_1_1_1_3_1_1_1_1_1_1_1")'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_1_1_1_1_1' class='box' transform='translate(2153,618)'>
+<rect class='boxcompositor' x='0' y='8' width='60' height='31' rx='9'/>
+<circle cx='42' cy='14' r='2'/>
+<circle cx='42' cy='23' r='2'/>
+<circle cx='42' cy='32' r='2'/>
+<text class='small' x='30' y='17'>1</text>
+<text class='small' x='30' y='26'>2</text>
+<text class='small' x='30' y='35'>3</text>
+<line x1='42' y1='14' x2='42' y2='32'/>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='59' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_1_1_1_1_1' onclick='show("_1_1_1_3_1_1_1_1_1_1_1_1")'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_1_1_1_1_1_1' class='box' transform='translate(2258,618)'>
+<rect class='shadow' x='3' y='3' width='255' height='46'/>
+<rect class='boxelement' x='0' y='0' width='255' height='46'
+onmouseover='makeVisible("_1_1_1_3_1_1_1_1_1_1_1_1_1")' onmouseout='makeHidden("_1_1_1_3_1_1_1_1_1_1_1_1_1")'/>
+<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf</text>
+<text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
+<text class='strong' x='5' y='27'>audit</text>
+<text class='visible' x='5' y='41'>type: auditType</text>
+<text x='5' y='59'>0..1</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='254' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_1_1_1_1_1_1' onclick='show("_1_1_1_3_1_1_1_1_1_1_1_1_1")'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_1_1_1_1_1_1_1' class='box' transform='translate(2558,618)'>
+<rect class='boxloop' x='0' y='12' width='60' height='21' rx='9'/>
+<polygon class='filled' points='33,8 28,12 33,17'/>
+<polygon class='filled' points='55,24 60,19 65,24'/>
+<text x='10' y='27'>LOOP</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_1_1_1_1_2' class='box' transform='translate(2153,689)'>
 <rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
 <rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
-onmouseover='makeVisible("_1_1_1_3_1_1_1_1_1_1_1")' onmouseout='makeHidden("_1_1_1_3_1_1_1_1_1_1_1")'/>
+onmouseover='makeVisible("_1_1_1_3_1_1_1_1_1_1_1_2")' onmouseout='makeHidden("_1_1_1_3_1_1_1_1_1_1_1_2")'/>
 <text class='strong' x='5' y='27'><tspan class='big'>@</tspan> table</text>
 <text class='visible' x='5' y='41'>type: string</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
 <line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
 </g>
 
-<g id='_1_1_1_3_1_1_1_1_1_1_2' class='box' transform='translate(2168,334)'>
+<g id='_1_1_1_3_1_1_1_1_1_1_1_3' class='box' transform='translate(2153,760)'>
 <rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
 <rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
-onmouseover='makeVisible("_1_1_1_3_1_1_1_1_1_1_2")' onmouseout='makeHidden("_1_1_1_3_1_1_1_1_1_1_2")'/>
+onmouseover='makeVisible("_1_1_1_3_1_1_1_1_1_1_1_3")' onmouseout='makeHidden("_1_1_1_3_1_1_1_1_1_1_1_3")'/>
 <text class='strong' x='5' y='27'><tspan class='big'>@</tspan> catalog</text>
 <text class='visible' x='5' y='41'>type: string</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
 <line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
 </g>
 
-<g id='_1_1_1_3_1_1_1_1_1_1_3' class='box' transform='translate(2168,405)'>
+<g id='_1_1_1_3_1_1_1_1_1_1_1_4' class='box' transform='translate(2153,831)'>
 <rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
 <rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
-onmouseover='makeVisible("_1_1_1_3_1_1_1_1_1_1_3")' onmouseout='makeHidden("_1_1_1_3_1_1_1_1_1_1_3")'/>
+onmouseover='makeVisible("_1_1_1_3_1_1_1_1_1_1_1_4")' onmouseout='makeHidden("_1_1_1_3_1_1_1_1_1_1_1_4")'/>
 <text class='strong' x='5' y='27'><tspan class='big'>@</tspan> schema</text>
 <text class='visible' x='5' y='41'>type: string</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
-<line class='connection' id='p_1_1_1_3_1_1_1_1_1_1_3' x1='-35' y1='-119' x2='-35' y2='-40'/>
+<line class='connection' id='p_1_1_1_3_1_1_1_1_1_1_1_4' x1='-35' y1='-190' x2='-35' y2='-40'/>
 <path class='connection' d='M-35,-40 Q-35,15 0,23'/>
 </g>
 
-<g id='_1_1_1_3_1_1_1_1_2' class='box' transform='translate(1739,476)'>
+<g id='_1_1_1_3_1_1_1_1_1_2' class='box' transform='translate(1748,902)'>
+<rect class='shadow' x='3' y='3' width='129' height='46' rx='9'/>
+<rect class='boxattribute1' x='0' y='0' width='129' height='46' rx='9'
+onmouseover='makeVisible("_1_1_1_3_1_1_1_1_1_2")' onmouseout='makeHidden("_1_1_1_3_1_1_1_1_1_2")'/>
+<text class='strong' x='5' y='27'><tspan class='big'>@</tspan> type</text>
+<text class='visible' x='5' y='41'>type: auditTypeType</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
+<line class='connection' id='p_1_1_1_3_1_1_1_1_1_2' x1='-35' y1='-261' x2='-35' y2='-40'/>
+<path class='connection' d='M-35,-40 Q-35,15 0,23'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2' class='box' transform='translate(1343,973)'>
+<rect class='boxcompositor' x='0' y='8' width='60' height='31' rx='9'/>
+<circle cx='42' cy='14' r='2'/>
+<circle cx='42' cy='23' r='2'/>
+<circle cx='42' cy='32' r='2'/>
+<text class='small' x='30' y='17'>1</text>
+<text class='small' x='30' y='26'>2</text>
+<text class='small' x='30' y='35'>3</text>
+<line x1='42' y1='14' x2='42' y2='32'/>
+<line class='connection' id='p_1_1_1_3_1_1_1_2' x1='-35' y1='-332' x2='-35' y2='-40'/>
+<path class='connection' d='M-35,-40 Q-35,15 0,23'/>
+<use x='59' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_2' onclick='show("_1_1_1_3_1_1_1_2")'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2_1' class='box' transform='translate(1448,973)'>
+<rect class='shadow' x='3' y='3' width='255' height='46'/>
+<rect class='boxelement' x='0' y='0' width='255' height='46'
+onmouseover='makeVisible("_1_1_1_3_1_1_1_2_1")' onmouseout='makeHidden("_1_1_1_3_1_1_1_2_1")'/>
+<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf</text>
+<text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
+<text class='strong' x='5' y='27'>comboBox</text>
+<text class='visible' x='5' y='41'>type: comboBoxType</text>
+<text x='5' y='59'>0..∞</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='254' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_2_1' onclick='show("_1_1_1_3_1_1_1_2_1")'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2_1_1' class='box' transform='translate(1748,973)'>
+<rect class='boxcompositor' x='0' y='8' width='60' height='31' rx='9'/>
+<circle cx='42' cy='14' r='2'/>
+<circle cx='42' cy='23' r='2'/>
+<circle cx='42' cy='32' r='2'/>
+<text class='small' x='30' y='17'>1</text>
+<text class='small' x='30' y='26'>2</text>
+<text class='small' x='30' y='35'>3</text>
+<line x1='42' y1='14' x2='42' y2='32'/>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='59' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_2_1_1' onclick='show("_1_1_1_3_1_1_1_2_1_1")'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2_1_1_1' class='box' transform='translate(1853,973)'>
+<rect class='shadow' x='3' y='3' width='255' height='46'/>
+<rect class='boxelement' x='0' y='0' width='255' height='46'
+onmouseover='makeVisible("_1_1_1_3_1_1_1_2_1_1_1")' onmouseout='makeHidden("_1_1_1_3_1_1_1_2_1_1_1")'/>
+<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf</text>
+<text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
+<text class='strong' x='5' y='27'>reloadOn</text>
+<text class='visible' x='5' y='41'>type: dbTableType</text>
+<text x='5' y='59'>0..∞</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='254' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_2_1_1_1' onclick='show("_1_1_1_3_1_1_1_2_1_1_1")'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2_1_1_1_1' class='box' transform='translate(2153,973)'>
+<rect class='boxcompositor' x='0' y='8' width='60' height='31' rx='9'/>
+<circle cx='42' cy='14' r='2'/>
+<circle cx='42' cy='23' r='2'/>
+<circle cx='42' cy='32' r='2'/>
+<text class='small' x='30' y='17'>1</text>
+<text class='small' x='30' y='26'>2</text>
+<text class='small' x='30' y='35'>3</text>
+<line x1='42' y1='14' x2='42' y2='32'/>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='59' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_2_1_1_1_1' onclick='show("_1_1_1_3_1_1_1_2_1_1_1_1")'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2_1_1_1_1_1' class='box' transform='translate(2258,973)'>
+<rect class='shadow' x='3' y='3' width='255' height='46'/>
+<rect class='boxelement' x='0' y='0' width='255' height='46'
+onmouseover='makeVisible("_1_1_1_3_1_1_1_2_1_1_1_1_1")' onmouseout='makeHidden("_1_1_1_3_1_1_1_2_1_1_1_1_1")'/>
+<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf</text>
+<text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
+<text class='strong' x='5' y='27'>audit</text>
+<text class='visible' x='5' y='41'>type: auditType</text>
+<text x='5' y='59'>0..1</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='254' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_2_1_1_1_1_1' onclick='show("_1_1_1_3_1_1_1_2_1_1_1_1_1")'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2_1_1_1_1_1_1' class='box' transform='translate(2558,973)'>
+<rect class='boxcompositor' x='0' y='8' width='60' height='31' rx='9'/>
+<circle cx='42' cy='14' r='2'/>
+<circle cx='42' cy='23' r='2'/>
+<circle cx='42' cy='32' r='2'/>
+<text class='small' x='30' y='17'>1</text>
+<text class='small' x='30' y='26'>2</text>
+<text class='small' x='30' y='35'>3</text>
+<line x1='42' y1='14' x2='42' y2='32'/>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='59' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_2_1_1_1_1_1_1' onclick='show("_1_1_1_3_1_1_1_2_1_1_1_1_1_1")'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1' class='box' transform='translate(2663,973)'>
+<rect class='shadow' x='3' y='3' width='255' height='46'/>
+<rect class='boxelement' x='0' y='0' width='255' height='46'
+onmouseover='makeVisible("_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1")' onmouseout='makeHidden("_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1")'/>
+<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf</text>
+<text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
+<text class='strong' x='5' y='27'>targetLogTable</text>
+<text class='visible' x='5' y='41'>type: dbTableType</text>
+<text x='5' y='59'>0..1</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='254' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1' onclick='show("_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1")'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_1' class='box' transform='translate(2963,973)'>
+<rect class='boxcompositor' x='0' y='8' width='60' height='31' rx='9'/>
+<circle cx='42' cy='14' r='2'/>
+<circle cx='42' cy='23' r='2'/>
+<circle cx='42' cy='32' r='2'/>
+<text class='small' x='30' y='17'>1</text>
+<text class='small' x='30' y='26'>2</text>
+<text class='small' x='30' y='35'>3</text>
+<line x1='42' y1='14' x2='42' y2='32'/>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='59' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_1' onclick='show("_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_1")'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_1_1' class='box' transform='translate(3068,973)'>
+<rect class='shadow' x='3' y='3' width='255' height='46'/>
+<rect class='boxelement' x='0' y='0' width='255' height='46'
+onmouseover='makeVisible("_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_1_1")' onmouseout='makeHidden("_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_1_1")'/>
+<text class='visible' x='5' y='13'>http://www.lbenda.cz/schema/dbapp/ExConf</text>
+<text class='hidden' visibility='hidden' x='5' y='13'>nillable: 0</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>abstract: 0</text>
+<text class='strong' x='5' y='27'>audit</text>
+<text class='visible' x='5' y='41'>type: auditType</text>
+<text x='5' y='59'>0..1</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+<use x='254' y='17' xlink:href='#minus' id='s_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_1_1' onclick='show("_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_1_1")'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_1_1_1' class='box' transform='translate(3368,973)'>
+<rect class='boxloop' x='0' y='12' width='60' height='21' rx='9'/>
+<polygon class='filled' points='33,8 28,12 33,17'/>
+<polygon class='filled' points='55,24 60,19 65,24'/>
+<text x='10' y='27'>LOOP</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_2' class='box' transform='translate(2963,1044)'>
 <rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
 <rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
-onmouseover='makeVisible("_1_1_1_3_1_1_1_1_2")' onmouseout='makeHidden("_1_1_1_3_1_1_1_1_2")'/>
+onmouseover='makeVisible("_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_2")' onmouseout='makeHidden("_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_2")'/>
+<text class='strong' x='5' y='27'><tspan class='big'>@</tspan> table</text>
+<text class='visible' x='5' y='41'>type: string</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_3' class='box' transform='translate(2963,1115)'>
+<rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
+<rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
+onmouseover='makeVisible("_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_3")' onmouseout='makeHidden("_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_3")'/>
+<text class='strong' x='5' y='27'><tspan class='big'>@</tspan> catalog</text>
+<text class='visible' x='5' y='41'>type: string</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_4' class='box' transform='translate(2963,1186)'>
+<rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
+<rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
+onmouseover='makeVisible("_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_4")' onmouseout='makeHidden("_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_4")'/>
+<text class='strong' x='5' y='27'><tspan class='big'>@</tspan> schema</text>
+<text class='visible' x='5' y='41'>type: string</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
+<line class='connection' id='p_1_1_1_3_1_1_1_2_1_1_1_1_1_1_1_4' x1='-35' y1='-190' x2='-35' y2='-40'/>
+<path class='connection' d='M-35,-40 Q-35,15 0,23'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2_1_1_1_1_1_2' class='box' transform='translate(2558,1257)'>
+<rect class='shadow' x='3' y='3' width='129' height='46' rx='9'/>
+<rect class='boxattribute1' x='0' y='0' width='129' height='46' rx='9'
+onmouseover='makeVisible("_1_1_1_3_1_1_1_2_1_1_1_1_1_2")' onmouseout='makeHidden("_1_1_1_3_1_1_1_2_1_1_1_1_1_2")'/>
+<text class='strong' x='5' y='27'><tspan class='big'>@</tspan> type</text>
+<text class='visible' x='5' y='41'>type: auditTypeType</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
+<line class='connection' id='p_1_1_1_3_1_1_1_2_1_1_1_1_1_2' x1='-35' y1='-261' x2='-35' y2='-40'/>
+<path class='connection' d='M-35,-40 Q-35,15 0,23'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2_1_1_1_2' class='box' transform='translate(2153,1328)'>
+<rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
+<rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
+onmouseover='makeVisible("_1_1_1_3_1_1_1_2_1_1_1_2")' onmouseout='makeHidden("_1_1_1_3_1_1_1_2_1_1_1_2")'/>
+<text class='strong' x='5' y='27'><tspan class='big'>@</tspan> table</text>
+<text class='visible' x='5' y='41'>type: string</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2_1_1_1_3' class='box' transform='translate(2153,1399)'>
+<rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
+<rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
+onmouseover='makeVisible("_1_1_1_3_1_1_1_2_1_1_1_3")' onmouseout='makeHidden("_1_1_1_3_1_1_1_2_1_1_1_3")'/>
+<text class='strong' x='5' y='27'><tspan class='big'>@</tspan> catalog</text>
+<text class='visible' x='5' y='41'>type: string</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
+<line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2_1_1_1_4' class='box' transform='translate(2153,1470)'>
+<rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
+<rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
+onmouseover='makeVisible("_1_1_1_3_1_1_1_2_1_1_1_4")' onmouseout='makeHidden("_1_1_1_3_1_1_1_2_1_1_1_4")'/>
+<text class='strong' x='5' y='27'><tspan class='big'>@</tspan> schema</text>
+<text class='visible' x='5' y='41'>type: string</text>
+<text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
+<line class='connection' id='p_1_1_1_3_1_1_1_2_1_1_1_4' x1='-35' y1='-474' x2='-35' y2='-40'/>
+<path class='connection' d='M-35,-40 Q-35,15 0,23'/>
+</g>
+
+<g id='_1_1_1_3_1_1_1_2_1_2' class='box' transform='translate(1748,1541)'>
+<rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
+<rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
+onmouseover='makeVisible("_1_1_1_3_1_1_1_2_1_2")' onmouseout='makeHidden("_1_1_1_3_1_1_1_2_1_2")'/>
 <text class='strong' x='5' y='27'><tspan class='big'>@</tspan> column</text>
 <text class='visible' x='5' y='41'>type: string</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
 <line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
 </g>
 
-<g id='_1_1_1_3_1_1_1_1_3' class='box' transform='translate(1739,547)'>
+<g id='_1_1_1_3_1_1_1_2_1_3' class='box' transform='translate(1748,1612)'>
 <rect class='shadow' x='3' y='3' width='105' height='46' rx='9'/>
 <rect class='boxattribute1' x='0' y='0' width='105' height='46' rx='9'
-onmouseover='makeVisible("_1_1_1_3_1_1_1_1_3")' onmouseout='makeHidden("_1_1_1_3_1_1_1_1_3")'/>
+onmouseover='makeVisible("_1_1_1_3_1_1_1_2_1_3")' onmouseout='makeHidden("_1_1_1_3_1_1_1_2_1_3")'/>
 <text class='strong' x='5' y='27'><tspan class='big'>@</tspan> tableOfKeySQL</text>
 <text class='visible' x='5' y='41'>type: IDREF</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
 <line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
 </g>
 
-<g id='_1_1_1_3_1_1_1_1_4' class='box' transform='translate(1739,618)'>
+<g id='_1_1_1_3_1_1_1_2_1_4' class='box' transform='translate(1748,1683)'>
 <rect class='shadow' x='3' y='3' width='99' height='46' rx='9'/>
 <rect class='boxattribute1' x='0' y='0' width='99' height='46' rx='9'
-onmouseover='makeVisible("_1_1_1_3_1_1_1_1_4")' onmouseout='makeHidden("_1_1_1_3_1_1_1_1_4")'/>
+onmouseover='makeVisible("_1_1_1_3_1_1_1_2_1_4")' onmouseout='makeHidden("_1_1_1_3_1_1_1_2_1_4")'/>
 <text class='strong' x='5' y='27'><tspan class='big'>@</tspan> column_value</text>
 <text class='visible' x='5' y='41'>type: string</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
 <line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
 </g>
 
-<g id='_1_1_1_3_1_1_1_1_5' class='box' transform='translate(1739,689)'>
+<g id='_1_1_1_3_1_1_1_2_1_5' class='box' transform='translate(1748,1754)'>
 <rect class='shadow' x='3' y='3' width='105' height='46' rx='9'/>
 <rect class='boxattribute1' x='0' y='0' width='105' height='46' rx='9'
-onmouseover='makeVisible("_1_1_1_3_1_1_1_1_5")' onmouseout='makeHidden("_1_1_1_3_1_1_1_1_5")'/>
+onmouseover='makeVisible("_1_1_1_3_1_1_1_2_1_5")' onmouseout='makeHidden("_1_1_1_3_1_1_1_2_1_5")'/>
 <text class='strong' x='5' y='27'><tspan class='big'>@</tspan> column_choice</text>
 <text class='visible' x='5' y='41'>type: string</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
 <line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
 </g>
 
-<g id='_1_1_1_3_1_1_1_1_6' class='box' transform='translate(1739,760)'>
+<g id='_1_1_1_3_1_1_1_2_1_6' class='box' transform='translate(1748,1825)'>
 <rect class='shadow' x='3' y='3' width='111' height='46' rx='9'/>
 <rect class='boxattribute2' x='0' y='0' width='111' height='46' rx='9'
-onmouseover='makeVisible("_1_1_1_3_1_1_1_1_6")' onmouseout='makeHidden("_1_1_1_3_1_1_1_1_6")'/>
+onmouseover='makeVisible("_1_1_1_3_1_1_1_2_1_6")' onmouseout='makeHidden("_1_1_1_3_1_1_1_2_1_6")'/>
 <text class='strong' x='5' y='27'><tspan class='big'>@</tspan> column_tooltip</text>
 <text class='visible' x='5' y='41'>type: string</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>use: optional</text>
-<line class='connection' id='p_1_1_1_3_1_1_1_1_6' x1='-35' y1='-474' x2='-35' y2='-40'/>
+<line class='connection' id='p_1_1_1_3_1_1_1_2_1_6' x1='-35' y1='-829' x2='-35' y2='-40'/>
 <path class='connection' d='M-35,-40 Q-35,15 0,23'/>
 </g>
 
-<g id='_1_1_1_3_1_1_2' class='box' transform='translate(1310,831)'>
+<g id='_1_1_1_3_1_1_2' class='box' transform='translate(1238,1896)'>
 <rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
 <rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
 onmouseover='makeVisible("_1_1_1_3_1_1_2")' onmouseout='makeHidden("_1_1_1_3_1_1_2")'/>
@@ -601,7 +1033,7 @@ onmouseover='makeVisible("_1_1_1_3_1_1_2")' onmouseout='makeHidden("_1_1_1_3_1_1
 <line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
 </g>
 
-<g id='_1_1_1_3_1_1_3' class='box' transform='translate(1310,902)'>
+<g id='_1_1_1_3_1_1_3' class='box' transform='translate(1238,1967)'>
 <rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
 <rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
 onmouseover='makeVisible("_1_1_1_3_1_1_3")' onmouseout='makeHidden("_1_1_1_3_1_1_3")'/>
@@ -611,14 +1043,14 @@ onmouseover='makeVisible("_1_1_1_3_1_1_3")' onmouseout='makeHidden("_1_1_1_3_1_1
 <line class='connection' x1='-35' y1='23' x2='0' y2='23'/>
 </g>
 
-<g id='_1_1_1_3_1_1_4' class='box' transform='translate(1310,973)'>
+<g id='_1_1_1_3_1_1_4' class='box' transform='translate(1238,2038)'>
 <rect class='shadow' x='3' y='3' width='93' height='46' rx='9'/>
 <rect class='boxattribute1' x='0' y='0' width='93' height='46' rx='9'
 onmouseover='makeVisible("_1_1_1_3_1_1_4")' onmouseout='makeHidden("_1_1_1_3_1_1_4")'/>
 <text class='strong' x='5' y='27'><tspan class='big'>@</tspan> schema</text>
 <text class='visible' x='5' y='41'>type: string</text>
 <text class='hidden' visibility='hidden' x='5' y='41'>use: required</text>
-<line class='connection' id='p_1_1_1_3_1_1_4' x1='-35' y1='-687' x2='-35' y2='-40'/>
+<line class='connection' id='p_1_1_1_3_1_1_4' x1='-35' y1='-1397' x2='-35' y2='-40'/>
 <path class='connection' d='M-35,-40 Q-35,15 0,23'/>
 </g>
 
