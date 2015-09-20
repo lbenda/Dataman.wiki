@@ -1,0 +1,7 @@
+Welcome to the Dataman wiki!
+
+Dataman is application for editing database and create simple solution which need to work with data.
+
+This isn't anothe SQL manager. This application pointing to simple editing of data in database. When you have database, but you haven't applicaiton to work with the data.
+
+This application work with foreign key and prepare combo box for you for simplicity your work etc.
