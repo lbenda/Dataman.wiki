@@ -1,7 +1,22 @@
-Welcome to the Dataman wiki!
+* Welcome to the Dataman wiki!
 
 Dataman is application for editing database and create simple solution which need to work with data.
 
-This isn't anothe SQL manager. This application pointing to simple editing of data in database. When you have database, but you haven't applicaiton to work with the data.
+This isn't another SQL manager. This application pointing to simple editing of data in database. When you have database, but you haven't application to work with the data.
 
 This application work with foreign key and prepare combo box for you for simplicity your work etc.
+
+* Technology
+
+Current version of application use Java 1.8 (extensively) and JavaFX.
+
+The first version of application use NetBeans platform and can run in Java 1.7.
+
+* JavaFX
+
+The JavaFX is modern and user Observer patter. The developing with this is fast, even faster then working with NetBeans RCP even you must develop a lot of function by hand.
+
+The cons of JavaFX is still young. There missing a lot of things there. This application can be used as demo how to solve some common problem with JavaFX.
+
+   1) PopUp window when you click on TableView header - Is solved as custom MenuItem inside ContextMenu
+   2) DatePicker and DateTimePicker in TableView
