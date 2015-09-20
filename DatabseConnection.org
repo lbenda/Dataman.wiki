@@ -14,6 +14,20 @@ The schema of configuration: [[https://raw.githubusercontent.com/lbenda/DBApp/ma
 The image of XSD structure for better uderstanding: [[img/ExConf.png]]
 [[img/ExConf.svg][(Structure of XSD in SVG)]]
 
+*** Database stored configuration
+The configuration in database is must be in specific structure:
+#+BEGIN_SRC sql
+CREATE TABLE "DATAMAN"."EXCONF" (
+   ID integer PRIMARY KEY NOT NULL,
+   USR varchar,
+   CREATED timestamp,
+   EXCONF varchar
+);
+#+END_SRC
+In configuration you set path to table with extended configuration by schema and table. So in this case it will be DATAMAN.EXCONF.
+
+The user which use configuration is set by parameter USR. The username is take from username in JDBC connection.
+
 ** Audit
 System can audit changes in table or schema. It's not same as versionging, because applicaiton can't return back to previous version, but audit give user information about previous states of database.
 
