@@ -12,11 +12,8 @@ Current version of application use Java 1.8 (extensively) and JavaFX.
 
 The first version of application use NetBeans platform and can run in Java 1.7.
 
-* JavaFX
+* Icons
 
-The JavaFX is modern and user Observer patter. The developing with this is fast, even faster then working with NetBeans RCP even you must develop a lot of function by hand.
+The icon set of application is mainly toke from [[http://kde-look.org/content/show.php/Oxygen+Icons?content=74184][Oxygen Icons]].
 
-The cons of JavaFX is still young. There missing a lot of things there. This application can be used as demo how to solve some common problem with JavaFX.
-
-   1) PopUp window when you click on TableView header - Is solved as custom MenuItem inside ContextMenu
-   2) DatePicker and DateTimePicker in TableView
+Application use icons in size 12, 16, 32 and 48 pixels.

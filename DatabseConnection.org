@@ -1,17 +1,17 @@
-#+TITLE: Databse connection
+#+TITLE: Database connection
 
 The database connection is configured on first tab *DATABASE*
 
-Every operation which except New is executed on configuratino which you choose in combo box.
+Every operation which except New is executed on configuration which you choose in combo box.
 
 ** Extended configuration
-Extended configuration is used for more specific configuration of DB tool. As audit loging of table, or show combo box for selecting enumeration values.
+Extended configuration is used for more specific configuration of DB tool. As audit logging of table, or show combo box for selecting enumeration values.
 
 The extended configuration can be stored in file or in database.
 
 The schema of configuration: [[https://raw.githubusercontent.com/lbenda/DBApp/master/xsd/src/main/resources/ExConf.xsd][ExConf.xsd]]
 
-The image of XSD structure for better uderstanding: [[img/ExConf.png]]
+The image of XSD structure for better understand: [[img/ExConf.png]]
 [[img/ExConf.svg][(Structure of XSD in SVG)]]
 
 *** Database stored configuration
@@ -29,17 +29,16 @@ In configuration you set path to table with extended configuration by schema and
 The user which use configuration is set by parameter USR. The username is take from username in JDBC connection.
 
 ** Audit
-System can audit changes in table or schema. It's not same as versionging, because applicaiton can't return back to previous version, but audit give user information about previous states of database.
+System can audit changes in table or schema. It's not same as versioning, because application can't return back to previous version, but audit give user information about previous states of database.
 
 Auditing is switch on by extended configuration. The elements: *schema* and *table* can hold one element *audit* which define how application write audit data. If user switch on audit on whole schema, then all tables is audit expect table which have different configuration by element *audit*.
 
-The element *audit* require atribute /type/ which specify type of auditing. Any type of auditing then need some othere configuration as attribute, or subelement of element *audit*, the table bellow describe it.
+The element *audit* require attribute /type/ which specify type of auditing. Any type of auditing then need some other configuration as attribute, or sub-element of element *audit*, the table bellow describe it.
 
-
-| Audit type        | Description                                                    | Additonal configuration                                                                                                                          |
+| Audit type        | Description                                                    | Additional configuration                                                                                                                          |
 | -----------       | -----------                                                    | -----------------------                                                                                                                          |
 | **none**          | The audit is switch off for schema or table                    |                                                                                                                                                  |
-| **sqlLogToTable** | Write executed SQL including parameters as string to log table | In the databse must be create audit table type 1. In element **targetLogTable** is defined catalog, schema and name of table where log is saved. |
+| **sqlLogToTable** | Write executed SQL including parameters as string to log table | In the database must be create audit table type 1. In element **targetLogTable** is defined catalog, schema and name of table where log is saved. |
 
 Audit tables structure
   - Type 1:

@@ -1,0 +1,13 @@
+* JavaFX
+
+The JavaFX is modern and user Observer patter. The developing with this is fast, even faster then working with NetBeans RCP even you must develop a lot of function by hand.
+
+The cons of JavaFX is still young. There missing a lot of things. This application is also technological demo, how to solve some common problem with JavaFX.
+
+   1) PopUp window when you click on TableView header - Is solved as custom MenuItem inside ContextMenu
+   2) DatePicker and DateTimePicker in TableView
+
+** Graphics modules
+
+   - *Ribbon menu* : is fork of project which was presented by Pixel Duke: [https://pixelduke.wordpress.com/2015/01/11/ribbon-for-java-using-javafx/].
+   - *Text editor* : which is highlighted is from project of Tomas Mikula: [[https://github.com/TomasMikula/RichTextFX][org.fxmisc.richtext]].
