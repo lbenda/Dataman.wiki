@@ -35,10 +35,9 @@ Auditing is switch on by extended configuration. The elements: *schema* and *tab
 
 The element *audit* require attribute /type/ which specify type of auditing. Any type of auditing then need some other configuration as attribute, or sub-element of element *audit*, the table bellow describe it.
 
-| Audit type        | Description                                                    | Additional configuration                                                                                                                          |
-| -----------       | -----------                                                    | -----------------------                                                                                                                          |
-| **none**          | The audit is switch off for schema or table                    |                                                                                                                                                  |
-| **sqlLogToTable** | Write executed SQL including parameters as string to log table | In the database must be create audit table type 1. In element **targetLogTable** is defined catalog, schema and name of table where log is saved. |
+| *Audit type*        | *Description*                                                    | *Additional configuration*                                                                                                                          |
+| *none*          | The audit is switch off for schema or table                    |                                                                                                                                                  |
+| *sqlLogToTable* | Write executed SQL including parameters as string to log table | In the database must be create audit table type 1. In element *targetLogTable* is defined catalog, schema and name of table where log is saved. |
 
 Audit tables structure
   - Type 1:

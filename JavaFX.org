@@ -9,5 +9,5 @@ The cons of JavaFX is still young. There missing a lot of things. This applicati
 
 ** Graphics modules
 
-   - *Ribbon menu* : is fork of project which was presented by Pixel Duke: [https://pixelduke.wordpress.com/2015/01/11/ribbon-for-java-using-javafx/].
+   - *Ribbon menu* : is fork of project which was presented by Pixel Duke: [[https://pixelduke.wordpress.com/2015/01/11/ribbon-for-java-using-javafx/]].
    - *Text editor* : which is highlighted is from project of Tomas Mikula: [[https://github.com/TomasMikula/RichTextFX][org.fxmisc.richtext]].
