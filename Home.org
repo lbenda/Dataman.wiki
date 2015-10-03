@@ -14,6 +14,6 @@ The first version of application use NetBeans platform and can run in Java 1.7.
 
 * Icons
 
-The icon set of application is mainly toke from [[http://kde-look.org/content/show.php/Oxygen+Icons?content=74184][Oxygen Icons]].
+The icon set of application is mainly take from [[http://kde-look.org/content/show.php/Oxygen+Icons?content=74184][Oxygen Icons]].
 
 Application use icons in size 12, 16, 32 and 48 pixels.

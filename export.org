@@ -1,0 +1,30 @@
+#+TITLE: Export data
+The exporting stored data is one of basic function of Dataman.
+
+Dataman can exporting data from table also from SQL which was executed. The basic exporting export data in standardised format, the advanced export can exported data format with templates.
+
+Export use the current selected table or result of SQL query (the last which use choose - click on the tab by mouse). The format is choose by file extension. The screenshot show how it's look like.
+
+[[img/screenshot_simpleExport.png]]
+
+** Supported basic format
+  - ODS - Open document format - LibreOffice/OpenOffice spreadsheet format. For exporting is used project [[http://www.jopendocument.org][jOpenDocument]]
+  - XLSX - New excel format. For exporting is used project [[https://poi.apache.org/][apache poi]]
+  - XLS - Old excel format. For exporting is used project [[https://poi.apache.org/][apache poi]]
+  - CSV - Comma separated value. The string is enclosed in quote " and in file contains header. The number use dot as decimal separator. For exporting is used project [[https://commons.apache.org/proper/commons-csv/][Commons CSV]]
+  - TXT - Fixed length format. The file contains header on first row, the column have fixed length which is same as max length of column in database (the CLOB can be sooooo big). This format have problem with serialize values which contains end row character \n. The number use dot as decimal separator. Export is custom made.
+
+*** Planed format which isn't implemented yet
+  - SQL - Export as insert statement.
+  - XMLv1 - XML format in version 1
+  - XMLv2 - XML format in version 2
+
+** Support for export with template
+   Exporting with template isn't implemented yet.
+
+   - XLST - Transform result with XSLT tranformer
+   - Velocity -
+   - Freemarker -
+   - Thymeleaf -
+
+* Store export configuration

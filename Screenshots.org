@@ -1,3 +1,6 @@
 * Screenshot
 ** Table with filter option
 [[img/screenshot_tableFilter.png]]
+
+** Simple export
+[[img/screenshot_simpleExport.png]]
