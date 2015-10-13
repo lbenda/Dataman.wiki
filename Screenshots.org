@@ -4,3 +4,6 @@
 
 ** Simple export
 [[img/screenshot_simpleExport.png]]
+
+** Template export
+[[img/screenshot_templateExport.png]]

@@ -1,0 +1,11 @@
+The main point of application is easy editing of database data.
+
+The databse data is stored in patterns like one-to-one, many-to-one etc. Every of this pattern need different GUI for simple editing. This page describe patterns and GUI which application recognize.
+
+*Note:* Currently no pattern is implemented.
+
+* Recognized patterns
+[[img/pattern.png]]
+
+* Wireframes for editing of patterns
+[[img/patternWireframes.png]]
