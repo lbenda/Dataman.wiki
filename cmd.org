@@ -1,0 +1,13 @@
+#+TITLE: Command line
+Application can be executed in headless mode. This mode can be user for execute in scripts which contains SQL.
+
+So the Dataman can be use as batch executor for any type of supported database.
+
+#+BEGIN_SRC shell
+usage: dataman
+ -c,--config <arg>    Name of configuration on which is executed script
+ -help,--h            Show this help
+ -i,--script <arg>    Input script which is executes
+ -mode <arg>          Application mode: development, test
+ -s,--scripts <arg>   Input scripts which is executes separated by comma
+#+BEGIN_END
