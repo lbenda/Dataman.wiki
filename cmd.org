@@ -5,9 +5,15 @@ So the Dataman can be use as batch executor for any type of supported database.
 
 #+BEGIN_SRC shell
 usage: dataman
- -c,--config <arg>    Name of configuration on which is executed script
- -help,--h            Show this help
- -i,--script <arg>    Input script which is executes
- -mode <arg>          Application mode: development, test
- -s,--scripts <arg>   Input scripts which is executes separated by comma
+ -c,--config <arg>     Name of configuration on which is executed script
+ -f,--format <arg>     Format which is used for formatting the returned
+                       data. CSV, SQL, TXT, XMLv1, XMLv2. Default is TXT.
+ -h,--help             Show this help
+ -i,--script <arg>     Input script which is executes.
+ -is,--scripts <arg>   Input scripts which is executes separated by comma
+    --mode <arg>       Application mode: development, test
+    --nos              Flag which switch of write SQL header to output.
+ -o,--output <arg>     Output file to which is data written
+ -os,--outputs <arg>   Output files to which is data written separated by
+                       comma. In order as input file.
 #+BEGIN_END
