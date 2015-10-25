@@ -22,3 +22,17 @@ Application use icons in size 12, 16, 32 and 48 pixels.
 
 * Headless - command line
 Application can be use as script executor [[file:cmd.org][CMD]].
+
+* Supported database
+The dataman wan't to support any of database, but tested is only on couple of databses.
+The best support is for:
+  - H2
+  - HSQLDB
+  - DB2
+  - MsSQL
+
+But application is also tested on:
+  - Derby
+  - PostgreSQL
+  - MySQL
+  - Sqlite
